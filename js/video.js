@@ -13,8 +13,8 @@
     var VIDEOS = [
         /* ---- VIDEOS (16:9) ---- */
         { type: "file", id: "assets/video/Solarpv.mp4", poster: "assets/img/solarpv.jpg", title: "Solarpv", client: "Solarpv", category: "Videos", tools: ["CapCut Pro"] },
-        { type: "file", id: "assets/video/KOME Final Subtitles Intro.mp4", poster: "assets/img/kome.jpg", title: "KOME lift and Elevator", client: "KOME", category: "Videos", tools: ["CapCut Pro"] },
-        { type: "file", id: "assets/video/Mtech Global.mp4", poster: "assets/img/mtech-global.jpg", title: "Mtech Global Investment Company", client: "Mtech Global Investment Company", category: "Videos", tools: ["CapCut Pro"] },
+        { type: "file", id: "assets/video/KOME Final.mp4", poster: "assets/img/kome.jpg", title: "KOME lift and Elevator", client: "KOME", category: "Videos", tools: ["CapCut Pro"] },
+        { type: "file", id: "assets/video/Mtech Global inv.mp4", poster: "assets/img/mtech-global.jpg", title: "Mtech Global Investment Company", client: "Mtech Global Investment Company", category: "Videos", tools: ["CapCut Pro"] },
 
         /* ---- REELS (vertical 9:16) ---- */
         { type: "file", id: "assets/video/Jireh Tech Video English.mp4", poster: "assets/img/jireh-english.jpg", title: "Jireh Tech Video (English)", client: "Jireh Tech", category: "Reels", tools: ["CapCut Pro"], vertical: true },
