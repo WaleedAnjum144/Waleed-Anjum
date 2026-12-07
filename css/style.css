@@ -469,7 +469,7 @@ article.card:hover {
     display: flex;
     flex-wrap: wrap;
     gap: 10px;
-    justify-content: center;
+    justify-content:start;
     margin-bottom: 30px
 }
 
@@ -2809,7 +2809,7 @@ section[id] {
     display: flex;
     flex-wrap: wrap;
     gap: 10px;
-    justify-content: center;
+    justify-content: flex-start;
     margin-bottom: 30px
 }
 
