@@ -176,3 +176,59 @@
     }, true);
 
 })();
+
+
+
+document.querySelectorAll(".form").forEach((form) => {
+  const whatsappNumber = "923067123116"; // Your WhatsApp number with country code
+
+  form.querySelectorAll("[data-via]").forEach((button) => {
+    button.addEventListener("click", () => {
+      // Validate the form
+      if (!form.reportValidity()) return;
+
+      // Get form values
+      const data = new FormData(form);
+
+      const name = data.get("Name");
+      const email = data.get("Email");
+      const service = data.get("Service");
+      const budget = data.get("Budget") || "Not specified";
+      const timeline = data.get("Timeline") || "Not specified";
+      const message = data.get("Message");
+
+      // Create message
+      const subject = form.dataset.subject || "Project enquiry";
+
+      const body = `
+${subject}
+
+Name: ${name}
+Email: ${email}
+
+Service: ${service}
+Budget: ${budget}
+Timeline: ${timeline}
+
+Project Details:
+${message}
+      `.trim();
+
+      // WhatsApp
+      if (button.dataset.via === "wa") {
+        const whatsappURL =
+          `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(body)}`;
+
+        window.open(whatsappURL, "_blank");
+      }
+
+      // Email
+      if (button.dataset.via === "mail") {
+        const mailtoURL =
+          `mailto:?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
+        window.location.href = mailtoURL;
+      }
+    });
+  });
+});
