@@ -1,1220 +1,1413 @@
 <!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
 
     <title>WordPress Developer | Waleed Anjum</title>
 
-    <meta name="description"
-        content="Waleed Anjum, WordPress developer with 4+ years of experience in responsive, SEO-ready websites, Figma and PSD to WordPress.">
+    <meta
+      name="description"
+      content="Waleed Anjum, WordPress developer with 4+ years of experience in responsive, SEO-ready websites, Figma and PSD to WordPress."
+    />
 
-    <link rel="icon" href="assets/img/avatar.jpg">
+    <link rel="icon" href="assets/img/avatar.jpg" />
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
 
     <link
-        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap"
-        rel="stylesheet">
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap"
+      rel="stylesheet"
+    />
 
-    <link rel="stylesheet" href="css/style.css">
-</head>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
 
-<body class="home">
-
+  <body class="home">
     <!-- Topbar -->
     <div class="topbar">
-        <div class="wrap">
-            <span>
-                <i class="dot"></i>
-                Available for new projects
-            </span>
+      <div class="wrap">
+        <span>
+          <i class="dot"></i>
+          Available for new projects
+        </span>
 
-            <span>
-                <a href="mailto:waleedanjum482@gmail.com">
-                    waleedanjum482@gmail.com
-                </a>
+        <span>
+          <a href="mailto:waleedanjum482@gmail.com">
+            waleedanjum482@gmail.com
+          </a>
 
-                <a href="https://www.linkedin.com/in/waleed-anjum-557a78261/" target="_blank" rel="noopener">
-                    LinkedIn
-                </a>
-            </span>
-        </div>
+          <a
+            href="https://www.linkedin.com/in/waleed-anjum-557a78261/"
+            target="_blank"
+            rel="noopener"
+          >
+            LinkedIn
+          </a>
+        </span>
+      </div>
     </div>
 
     <!-- Header -->
     <header class="header">
-        <div class="wrap bar">
+      <div class="wrap bar">
+        <a class="brand" href="#home">
+          <img
+            src="assets/img/avatar.jpg"
+            alt="Waleed Anjum"
+            width="46"
+            height="46"
+          />
 
-            <a class="brand" href="#home">
-                <img src="assets/img/avatar.jpg" alt="Waleed Anjum" width="46" height="46">
+          <span>
+            <b>Waleed Anjum</b>
+            <small>WordPress Developer</small>
+          </span>
+        </a>
 
-                <span>
-                    <b>Waleed Anjum</b>
-                    <small>WordPress Developer</small>
-                </span>
+        <button class="burger" aria-label="Menu" aria-expanded="false">
+          <i></i>
+          <i></i>
+          <i></i>
+        </button>
+
+        <nav class="nav" id="menu">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#work">Projects</a>
+          <a href="#video-editing">Video</a>
+          <a href="#reviews-sec">Reviews</a>
+          <a href="#contact">Contact</a>
+          <a class="btn small" href="#contact">Hire me</a>
+
+          <div class="mfoot">
+            <a href="https://wa.me/923067123116" target="_blank" rel="noopener">
+              <img src="assets/icons/whatsapp.svg" alt="" />
+              WhatsApp
             </a>
 
-            <button class="burger" aria-label="Menu" aria-expanded="false">
-                <i></i>
-                <i></i>
-                <i></i>
-            </button>
+            <a href="mailto:waleedanjum482@gmail.com">
+              <img src="assets/icons/gmail.svg" alt="" />
+              Email
+            </a>
 
-            <nav class="nav" id="menu">
-                <a href="#home">Home</a>
-                <a href="#about">About</a>
-                <a href="#services">Services</a>
-                <a href="#work">Projects</a>
-                <a href="#video-editing">Video</a>
-                <a href="#reviews-sec">Reviews</a>
-                <a href="#contact">Contact</a>
-                <a class="btn small" href="#contact">Hire me</a>
-
-                <div class="mfoot">
-                    <a href="https://wa.me/923067123116" target="_blank" rel="noopener">
-                        <img src="assets/icons/whatsapp.svg" alt="">
-                        WhatsApp
-                    </a>
-
-                    <a href="mailto:waleedanjum482@gmail.com">
-                        <img src="assets/icons/gmail.svg" alt="">
-                        Email
-                    </a>
-
-                    <a href="https://www.linkedin.com/in/waleed-anjum-557a78261/" target="_blank" rel="noopener">
-                        <img src="assets/icons/linkedin.svg" alt="">
-                        LinkedIn
-                    </a>
-                </div>
-            </nav>
-
-        </div>
+            <a
+              href="https://www.linkedin.com/in/waleed-anjum-557a78261/"
+              target="_blank"
+              rel="noopener"
+            >
+              <img src="assets/icons/linkedin.svg" alt="" />
+              LinkedIn
+            </a>
+          </div>
+        </nav>
+      </div>
     </header>
 
     <main>
-
-        <!-- Hero Section -->
-        <section class="herobg" id="home">
-
-            <div class="aurora" aria-hidden="true">
-                <i></i>
-                <i></i>
-                <i></i>
-            </div>
-
-            <canvas id="stars" aria-hidden="true"></canvas>
-
-            <div class="wrap hero">
-
-                <div class="intro">
-
-                    <p class="pill">
-                        <i class="dot"></i>
-                        WordPress developer · 4+ years
-                    </p>
-
-                    <h1>
-                        Hi, I'm Waleed.<br>
-                        I build
-                        <em id="type"
-                            data-words="WordPress websites|Figma to WordPress|PSD to WordPress|responsive layouts">
-                            WordPress websites
-                        </em>
-                    </h1>
-
-                    <p class="lead">
-                        Responsive, SEO-ready sites for international clients,
-                        handled from design handoff to go-live and ongoing maintenance.
-                    </p>
-
-                    <div class="actions">
-                        <a class="btn" href="#work">See my work →</a>
-
-                        <a class="btn ghost" href="https://wa.me/923067123116" target="_blank" rel="noopener">
-                            Chat on WhatsApp
-                        </a>
-                    </div>
-
-                    <div class="stats">
-                        <div>
-                            <b data-count="4">4</b>
-                            <b>+</b>
-                            <span>Years of experience</span>
-                        </div>
-
-                        <div>
-                            <b data-count="24">24</b>
-                            <span>Live projects shown</span>
-                        </div>
-
-                        <div>
-                            <b data-count="3">3</b>
-                            <span>WordPress builders</span>
-                        </div>
-                    </div>
-
-                </div>
-
-                <div class="heroart">
-
-                    <div class="ring" aria-hidden="true"></div>
-
-                    <figure class="portrait">
-                        <img src="assets/img/Cinematic Portrait in Black and White.png" alt="Portrait of Waleed Anjum">
-                    </figure>
-
-                    <span class="orb o1">
-                        <img src="assets/icons/wordpress.svg" alt="WordPress">
-                    </span>
-
-                    <span class="orb o2">
-                        <img src="assets/icons/figma.svg" alt="Figma">
-                    </span>
-
-                    <span class="orb o3">
-                        <img src="assets/icons/html5.svg" alt="HTML5">
-                    </span>
-
-                    <div class="code" aria-hidden="true">
-                        <span>design.handoff()</span>
-                        <span> .build("WordPress")</span>
-                        <span> .goLive();</span>
-                    </div>
-
-                </div>
-
-            </div>
-        </section>
-
-        <!-- Technology Marquee -->
-        <div class="marquee band">
-            <div class="track">
-
-                <div>
-                    <span>WordPress</span>
-                    <span>Elementor</span>
-                    <span>Divi</span>
-                    <span>WPBakery</span>
-                    <span>Figma to WordPress</span>
-                    <span>Bootstrap</span>
-                    <span>Tailwind</span>
-                    <span>JavaScript</span>
-                    <span>Shopify</span>
-                    <span>Webflow</span>
-                    <span>Wix</span>
-                </div>
-
-                <div aria-hidden="true">
-                    <span>WordPress</span>
-                    <span>Elementor</span>
-                    <span>Divi</span>
-                    <span>WPBakery</span>
-                    <span>Figma to WordPress</span>
-                    <span>Bootstrap</span>
-                    <span>Tailwind</span>
-                    <span>JavaScript</span>
-                    <span>Shopify</span>
-                    <span>Webflow</span>
-                    <span>Wix</span>
-                </div>
-
-            </div>
+      <!-- Hero Section -->
+      <section class="herobg" id="home">
+        <div class="aurora" aria-hidden="true">
+          <i></i>
+          <i></i>
+          <i></i>
         </div>
 
-        <!-- About Section -->
-        <section class="light aboutsec" id="about">
-
-            <div class="wrap about">
-
-                <div class="aboutpic reveal">
-                    <img src="assets/img/waleed-desk.jpg" alt="Waleed Anjum working at his desk">
-
-                    <div class="tag">
-                        <b>4+</b>
-                        <span>
-                            years building<br>
-                            WordPress sites
-                        </span>
-                    </div>
-                </div>
-
-                <div class="reveal">
-
-                    <p class="kicker">About me</p>
-
-                    <h2>
-                        Detail-oriented, from the first screen to the last fix.
-                    </h2>
-
-                    <p>
-                        I'm Waleed Anjum, a WordPress developer with 4+ years
-                        of experience delivering responsive, SEO-ready websites
-                        for international clients.
-                    </p>
-
-                    <p>
-                        I convert Figma and PSD designs into WordPress, build
-                        with Elementor, Divi and WPBakery, and write custom
-                        front-end code when a layout needs it. I'm comfortable
-                        owning a project from design handoff to go-live and
-                        ongoing maintenance.
-                    </p>
-
-                    <ul class="high">
-                        <li>
-                            <b>Page builders</b>
-                            <span>Elementor, Divi and WPBakery</span>
-                        </li>
-
-                        <li>
-                            <b>Design conversion</b>
-                            <span>Figma and PSD to WordPress</span>
-                        </li>
-
-                        <li>
-                            <b>Front-end</b>
-                            <span>HTML, CSS, Bootstrap, Tailwind, JavaScript</span>
-                        </li>
-
-                        <li>
-                            <b>Other platforms</b>
-                            <span>Some experience with Shopify, Wix and Webflow</span>
-                        </li>
-                    </ul>
-
-                    <div class="actions">
-                        <a class="btn dark" href="#contact">Work with me</a>
-
-                        <a class="btn ghost" href="https://wa.me/923067123116" target="_blank" rel="noopener">
-                            WhatsApp me
-                        </a>
-                    </div>
-
-                </div>
-
-            </div>
-
-            <div class="wrap facts reveal">
-
-                <div>
-                    <b>4+ years</b>
-                    <span>WordPress experience</span>
-                </div>
-
-                <div>
-                    <b>24 projects</b>
-                    <span>Live websites shown</span>
-                </div>
-
-                <div>
-                    <b>Worldwide</b>
-                    <span>International clients</span>
-                </div>
-
-                <div>
-                    <b>End to end</b>
-                    <span>Handoff to maintenance</span>
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- Services Section -->
-        <section class="wrap" id="services">
-
-            <div class="sechead reveal">
-                <span class="eyebrow">Services</span>
-                <h2>What I can do for you</h2>
-            </div>
-
-            <div class="grid three">
-
-                <article class="card service reveal" id="s1">
-                    <img class="art" src="assets/services/s1.svg" alt="" loading="lazy">
-                    <span class="num">01</span>
-                    <h3>Custom WordPress Websites</h3>
-                    <p>Responsive, SEO-ready business sites that are easy for you to manage.</p>
-                    <ul class="tags">
-                        <li>Elementor</li>
-                        <li>Divi</li>
-                        <li>WPBakery</li>
-                    </ul>
-                </article>
-
-                <article class="card service reveal" id="s2">
-                    <img class="art" src="assets/services/s2.svg" alt="" loading="lazy">
-                    <span class="num">02</span>
-                    <h3>Figma / PSD to WordPress</h3>
-                    <p>Your design converted into a faithful, responsive WordPress build.</p>
-                    <ul class="tags">
-                        <li>Figma</li>
-                        <li>PSD</li>
-                        <li>Pixel accuracy</li>
-                    </ul>
-                </article>
-
-                <article class="card service reveal" id="s3">
-                    <img class="art" src="assets/services/s3.svg" alt="" loading="lazy">
-                    <span class="num">03</span>
-                    <h3>Front-End Development</h3>
-                    <p>Custom sections and layouts where page builders are not enough.</p>
-                    <ul class="tags">
-                        <li>HTML</li>
-                        <li>CSS</li>
-                        <li>Bootstrap</li>
-                        <li>Tailwind</li>
-                        <li>JavaScript</li>
-                    </ul>
-                </article>
-
-                <article class="card service reveal" id="s4">
-                    <img class="art" src="assets/services/s4.svg" alt="" loading="lazy">
-                    <span class="num">04</span>
-                    <h3>SEO-Ready Setup</h3>
-                    <p>Clean structure, mobile friendliness and on-page basics from day one.</p>
-                    <ul class="tags">
-                        <li>Headings</li>
-                        <li>Meta</li>
-                        <li>Responsive</li>
-                    </ul>
-                </article>
-
-                <article class="card service reveal" id="s5">
-                    <img class="art" src="assets/services/s5.svg" alt="" loading="lazy">
-                    <span class="num">05</span>
-                    <h3>Shopify, Wix &amp; Webflow</h3>
-                    <p>Some hands-on experience launching sites on these platforms.</p>
-                    <ul class="tags">
-                        <li>Shopify</li>
-                        <li>Wix</li>
-                        <li>Webflow</li>
-                    </ul>
-                </article>
-
-                <article class="card service reveal" id="s6">
-                    <img class="art" src="assets/services/s6.svg" alt="" loading="lazy">
-                    <span class="num">06</span>
-                    <h3>Maintenance &amp; Support</h3>
-                    <p>Updates, fixes and improvements after your site goes live.</p>
-                    <ul class="tags">
-                        <li>Updates</li>
-                        <li>Fixes</li>
-                        <li>Content</li>
-                    </ul>
-                </article>
-
-            </div>
-        </section>
-
-        <!-- Skills Section -->
-        <section class="wrap" id="skills">
-
-            <div class="sechead reveal">
-                <span class="eyebrow">Toolbox</span>
-                <h2>Skills and tools</h2>
-            </div>
-
-            <div class="tools">
-
-                <div class="tool reveal">
-                    <i>
-                        <img src="assets/icons/wordpress.svg" alt="" width="30" height="30">
-                    </i>
-                    <span>WordPress<small>CMS</small></span>
-                </div>
-
-                <div class="tool reveal">
-                    <i>
-                        <img src="assets/icons/elementor.svg" alt="" width="30" height="30">
-                    </i>
-                    <span>Elementor<small>Page builder</small></span>
-                </div>
-
-                <div class="tool reveal">
-                    <i><b>D</b></i>
-                    <span>Divi<small>Page builder</small></span>
-                </div>
-
-                <div class="tool reveal">
-                    <i><b>W</b></i>
-                    <span>WPBakery<small>Page builder</small></span>
-                </div>
-
-                <div class="tool reveal">
-                    <i>
-                        <img src="assets/icons/figma.svg" alt="" width="30" height="30">
-                    </i>
-                    <span>Figma<small>Design to code</small></span>
-                </div>
-
-                <div class="tool reveal">
-                    <i>
-                        <img src="assets/icons/adobephotoshop.svg" alt="" width="30" height="30">
-                    </i>
-                    <span>Photoshop / PSD<small>Design to code</small></span>
-                </div>
-
-                <div class="tool reveal">
-                    <i>
-                        <img src="assets/icons/html5.svg" alt="" width="30" height="30">
-                    </i>
-                    <span>HTML5<small>Front-end</small></span>
-                </div>
-
-                <div class="tool reveal">
-                    <i>
-                        <img src="assets/icons/css3.svg" alt="" width="30" height="30">
-                    </i>
-                    <span>CSS3<small>Front-end</small></span>
-                </div>
-
-                <div class="tool reveal">
-                    <i>
-                        <img src="assets/icons/bootstrap.svg" alt="" width="30" height="30">
-                    </i>
-                    <span>Bootstrap<small>Framework</small></span>
-                </div>
-
-                <div class="tool reveal">
-                    <i>
-                        <img src="assets/icons/tailwindcss.svg" alt="" width="30" height="30">
-                    </i>
-                    <span>Tailwind CSS<small>Framework</small></span>
-                </div>
-
-                <div class="tool reveal">
-                    <i>
-                        <img src="assets/icons/javascript.svg" alt="" width="30" height="30">
-                    </i>
-                    <span>JavaScript<small>Basic</small></span>
-                </div>
-
-                <div class="tool reveal">
-                    <i>
-                        <img src="assets/icons/github.svg" alt="" width="30" height="30">
-                    </i>
-                    <span>GitHub<small>Version control</small></span>
-                </div>
-
-                <div class="tool reveal">
-                    <i>
-                        <img src="assets/icons/shopify.svg" alt="" width="30" height="30">
-                    </i>
-                    <span>Shopify<small>Some experience</small></span>
-                </div>
-
-                <div class="tool reveal">
-                    <i>
-                        <img src="assets/icons/wix.svg" alt="" width="30" height="30">
-                    </i>
-                    <span>Wix<small>Some experience</small></span>
-                </div>
-
-                <div class="tool reveal">
-                    <i>
-                        <img src="assets/icons/webflow.svg" alt="" width="30" height="30">
-                    </i>
-                    <span>Webflow<small>Some experience</small></span>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- Projects Section -->
-        <section class="work" id="work">
-
-            <div class="wrap">
-
-                <div class="sechead reveal">
-                    <span class="eyebrow">Selected work</span>
-                    <h2>Projects</h2>
-                </div>
-
-                <p class="hint">
-                    Hover a project to scroll it, or open the side preview.
-                </p>
-
-                <div class="filters">
-                    <button class="on" data-f="all">All</button>
-                    <button data-f="business">Business &amp; Trade</button>
-                    <button data-f="services">Services</button>
-                    <button data-f="construction">Construction &amp; Property</button>
-                    <button data-f="ecommerce">Stores &amp; Brands</button>
-                </div>
-
-                <div class="grid three clip" id="projects"></div>
-
-                <p class="center">
-                    <button type="button" class="btn ghost" id="more">
-                        Show all projects
-                    </button>
-                </p>
-
-            </div>
-
-            <div class="marquee names">
-                <div class="track">
-
-                    <div>
-                        <span>Shawnee Cycle &amp; Powersports</span>
-                        <span>Jasapadu Construction</span>
-                        <span>MTECH Global Solution</span>
-                        <span>Serenity Village</span>
-                        <span>The Modular Group</span>
-                        <span>Rowland Development</span>
-                        <span>NAS House Coffee</span>
-                         <span>Bizna Zoom</span>
-                        <span>ADU Store</span>
-                        <span>YLM Human Care</span>
-                        <span>Go Khalifah Cocoa</span>
-                        <span>Love Mom</span>
-                        <span>V-Shield Asia</span>
-                        <span>Go Khalifah Gold</span>
-                        <span>Trust Point</span>
-                        <span>Active Day Camps</span>
-                        <span>NetZero Modular</span>
-                        <span>Legaci Rituals</span>
-                        <span>Clearview Coach Group</span>
-                        <span>Your Happy Sleepers</span>
-                        <span>Hidayah Quran Academy</span>
-                        <span>The DD's Boutique Cattery</span>
-                        <span>Regency Kitchens</span>
-                        <span>Queen City Management</span>
-                     
-                    </div>
-
-                    <div aria-hidden="true">
-                        <span>Jasapadu Construction</span>
-                        <span>MTECH Global Solution</span>
-                        <span>The Modular Group</span>
-                        <span>NAS House Coffee</span>
-                        <span>ADU Store</span>
-                        <span>Rowland Development</span>
-                        <span>Serenity Village</span>
-                        <span>Go Khalifah Gold</span>
-                        <span>Trust Point</span>
-                        <span>Active Day Camps</span>
-                        <span>NetZero Modular</span>
-                        <span>YLM Human Care</span>
-                        <span>Regency Kitchens</span>
-                        <span>Queen City Management</span>
-                        <span>Shawnee Cycle &amp; Powersports</span>
-                        <span>Go Khalifah Cocoa</span>
-                        <span>Love Mom</span>
-                        <span>V-Shield Asia</span>
-                        <span>Legaci Rituals</span>
-                        <span>Clearview Coach Group</span>
-                        <span>Your Happy Sleepers</span>
-                        <span>Bizna Zoom</span>
-                        <span>Hidayah Quran Academy</span>
-                        <span>The DD's Boutique Cattery</span>
-                        
-                    </div>
-
-                </div>
-            </div>
-
-        </section>
-
-
-        <!-- Video Editing Section -->
-        <section class="wrap" id="video-editing">
-            <div class="sechead reveal">
-                <p class="kicker">Video editing</p>
-                <h2>Videos I edited for <span class="grad">clients</span></h2>
-                <p>Beyond websites, I edit promos, social reels and brand videos. Press play on any of them.</p>
-            </div>
-
-            <div class="vfilters" id="veFilters" role="group" aria-label="Filter videos"></div>
-            <div class="vgrid" id="veGrid"></div>
-
-            <div class="center">
-                <a class="btn" href="#contact">Get a video edited</a>
-            </div>
-
-            <div class="vmodal" id="veModal" role="dialog" aria-modal="true" aria-label="Video player">
-                <div class="vstage">
-                    <button class="vclose" id="veClose" type="button" aria-label="Close video">&times;</button>
-                    <div class="vframe" id="veFrame"></div>
-                    <p class="vcaption" id="veCaption"></p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Process Section -->
-        <section class="light" id="process">
-
-            <div class="wrap">
-
-                <div class="sechead reveal">
-                    <span class="eyebrow">How I work</span>
-                    <h2>Four simple steps</h2>
-                </div>
-
-                <div class="flow">
-
-                    <article class="stage reveal">
-                        <span class="node">1</span>
-
-                        <figure>
-                            <img src="assets/steps/step1.svg" alt="Illustration of step 1: Design handoff"
-                                loading="lazy">
-                        </figure>
-
-                        <div class="body">
-                            <span class="label">Step 1 of 4</span>
-                            <h3>Design handoff</h3>
-                            <p>
-                                You share your Figma, PSD or idea. We go through
-                                pages, features and timeline.
-                            </p>
-                            <ul>
-                                <li>Design files or brief</li>
-                                <li>Page list</li>
-                                <li>Scope agreed</li>
-                            </ul>
-                        </div>
-                    </article>
-
-                    <article class="stage reveal">
-                        <span class="node">2</span>
-
-                        <figure>
-                            <img src="assets/steps/step2.svg" alt="Illustration of step 2: Build" loading="lazy">
-                        </figure>
-
-                        <div class="body">
-                            <span class="label">Step 2 of 4</span>
-                            <h3>Build</h3>
-                            <p>
-                                I build the site in WordPress with Elementor,
-                                Divi or WPBakery, adding custom front-end code
-                                where needed.
-                            </p>
-                            <ul>
-                                <li>WordPress setup</li>
-                                <li>Page building</li>
-                                <li>Custom HTML, CSS, JS</li>
-                            </ul>
-                        </div>
-                    </article>
-
-                    <article class="stage reveal">
-                        <span class="node">3</span>
-
-                        <figure>
-                            <img src="assets/steps/step3.svg" alt="Illustration of step 3: Test" loading="lazy">
-                        </figure>
-
-                        <div class="body">
-                            <span class="label">Step 3 of 4</span>
-                            <h3>Test</h3>
-                            <p>
-                                I check the layout on different screen sizes
-                                and set up the SEO basics.
-                            </p>
-                            <ul>
-                                <li>Mobile and desktop checks</li>
-                                <li>Links and forms</li>
-                                <li>SEO basics</li>
-                            </ul>
-                        </div>
-                    </article>
-
-                    <article class="stage reveal">
-                        <span class="node">4</span>
-
-                        <figure>
-                            <img src="assets/steps/step4.svg" alt="Illustration of step 4: Go-live &amp; care"
-                                loading="lazy">
-                        </figure>
-
-                        <div class="body">
-                            <span class="label">Step 4 of 4</span>
-                            <h3>Go-live &amp; care</h3>
-                            <p>
-                                The site goes live, with handover and ongoing
-                                maintenance afterwards.
-                            </p>
-                            <ul>
-                                <li>Launch</li>
-                                <li>Handover</li>
-                                <li>Updates and fixes</li>
-                            </ul>
-                        </div>
-                    </article>
-
-                </div>
-            </div>
-        </section>
-
-        <!-- Testimonials Section -->
-        <section class="wrap" id="reviews-sec">
-
-            <div class="sechead reveal">
-                <span class="eyebrow">Testimonials</span>
-                <h2>Words from clients</h2>
-            </div>
-
-            <div class="carousel" id="testimonials" aria-label="Client testimonials">
-
-                <div class="slides"></div>
-
-                <div class="ctrl">
-                    <button class="prev" aria-label="Previous">←</button>
-                    <div class="dots"></div>
-                    <button class="next" aria-label="Next">→</button>
-                </div>
-
-            </div>
-
-            <details class="leave">
-                <summary>Leave a review</summary>
-
-                <form class="card form" data-subject="Client review">
-
-                    <h2>Leave a review</h2>
-
-                    <label>
-                        Your name
-                        <input name="Name" required>
-                    </label>
-
-                    <label>
-                        Company or website
-                        <input name="Company">
-                    </label>
-
-                    <label>
-                        Rating
-                        <select name="Rating">
-                            <option>5 / 5</option>
-                            <option>4 / 5</option>
-                            <option>3 / 5</option>
-                            <option>2 / 5</option>
-                            <option>1 / 5</option>
-                        </select>
-                    </label>
-
-                    <label>
-                        Your review
-                        <textarea name="Review" rows="5" required></textarea>
-                    </label>
-
-                    <div class="actions">
-                        <button class="btn" data-via="wa">
-                            Send on WhatsApp
-                        </button>
-
-                        <button class="btn ghost" data-via="mail">
-                            Send by email
-                        </button>
-                    </div>
-
-                </form>
-            </details>
-
-        </section>
-
-        <!-- FAQ Section -->
-        <section class="wrap" id="faq">
-
-            <div class="faqgrid">
-
-                <aside class="faqside reveal">
-
-                    <p class="kicker">FAQ</p>
-
-                    <h2>Questions before we start?</h2>
-
-                    <p>
-                        Quick answers about how I work. Need something else?
-                        Send me a message.
-                    </p>
-
-                    <div class="who">
-                        <img src="assets/img/avatar.jpg" alt="">
-
-                        <span>
-                            <b>Ask Waleed directly</b>
-                            <small>WhatsApp or email</small>
-                        </span>
-                    </div>
-
-                    <div class="actions">
-                        <a class="btn" href="https://wa.me/923067123116" target="_blank" rel="noopener">
-                            Chat on WhatsApp
-                        </a>
-
-                        <a class="btn ghost" href="mailto:waleedanjum482@gmail.com">
-                            Email me
-                        </a>
-                    </div>
-
-                </aside>
-
-                <div>
-
-                    <details class="reveal" name="faq" open>
-                        <summary>
-                            <i>01</i>
-                            <span>What should I send to get started?</span>
-                        </summary>
-                        <p>
-                            Your Figma or PSD file, or a short description of
-                            the pages you need, plus any websites you like.
-                        </p>
-                    </details>
-
-                    <details class="reveal" name="faq">
-                        <summary>
-                            <i>02</i>
-                            <span>Which builders do you work with?</span>
-                        </summary>
-                        <p>
-                            Elementor, Divi and WPBakery, with custom HTML,
-                            CSS and JavaScript where needed.
-                        </p>
-                    </details>
-
-                    <details class="reveal" name="faq">
-                        <summary>
-                            <i>03</i>
-                            <span>Can you help after launch?</span>
-                        </summary>
-                        <p>
-                            Yes. I offer ongoing maintenance, fixes and updates.
-                        </p>
-                    </details>
-
-                    <details class="reveal" name="faq">
-                        <summary>
-                            <i>04</i>
-                            <span>Do you work with international clients?</span>
-                        </summary>
-                        <p>
-                            Yes, my experience is in delivering websites
-                            for international clients.
-                        </p>
-                    </details>
-
-                    <details class="reveal" name="faq">
-                        <summary>
-                            <i>05</i>
-                            <span>Can you convert my Figma or PSD design?</span>
-                        </summary>
-                        <p>
-                            Yes. Figma and PSD to WordPress conversion is one
-                            of my main services.
-                        </p>
-                    </details>
-
-                    <details class="reveal" name="faq">
-                        <summary>
-                            <i>06</i>
-                            <span>Will my website work on mobile?</span>
-                        </summary>
-                        <p>
-                            Yes. I build responsive layouts and check them
-                            on different screen sizes.
-                        </p>
-                    </details>
-
-                </div>
-            </div>
-        </section>
-
-        <!-- CTA Section -->
-        <section class="wrap cta reveal">
-
-            <h2>Have a design ready to go live?</h2>
-
-            <p>
-                Send me your Figma, PSD or idea and let's plan the build.
+        <canvas id="stars" aria-hidden="true"></canvas>
+
+        <div class="wrap hero">
+          <div class="intro">
+            <p class="pill">
+              <i class="dot"></i>
+              WordPress developer · 4+ years
+            </p>
+
+            <h1>
+              Hi, I'm Waleed.<br />
+              I build
+              <em
+                id="type"
+                data-words="WordPress websites|Figma to WordPress|PSD to WordPress|responsive layouts"
+              >
+                WordPress websites
+              </em>
+            </h1>
+
+            <p class="lead">
+              Responsive, SEO-ready sites for international clients, handled
+              from design handoff to go-live and ongoing maintenance.
             </p>
 
             <div class="actions">
-                <a class="btn" href="#contact">Start a project</a>
+              <a class="btn" href="#work">See my work →</a>
 
-                <a class="btn ghost" href="https://wa.me/923067123116" target="_blank" rel="noopener">
-                    WhatsApp me
-                </a>
+              <a
+                class="btn ghost"
+                href="https://wa.me/923067123116"
+                target="_blank"
+                rel="noopener"
+              >
+                Chat on WhatsApp
+              </a>
             </div>
 
-        </section>
+            <div class="stats">
+              <div>
+                <b data-count="4">4</b>
+                <b>+</b>
+                <span>Years of experience</span>
+              </div>
 
-        <!-- Contact Section -->
-        <section class="wrap" id="contact">
+              <div>
+                <b data-count="24">24</b>
+                <span>Live projects shown</span>
+              </div>
 
-            <div class="sechead reveal">
-                <span class="eyebrow">Contact</span>
-                <h2>Let's talk about your project</h2>
+              <div>
+                <b data-count="3">3</b>
+                <span>WordPress builders</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="heroart">
+            <div class="ring" aria-hidden="true"></div>
+
+            <figure class="portrait">
+              <img
+                src="assets/img/Cinematic Portrait in Black and White.png"
+                alt="Portrait of Waleed Anjum"
+              />
+            </figure>
+
+            <span class="orb o1">
+              <img src="assets/icons/wordpress.svg" alt="WordPress" />
+            </span>
+
+            <span class="orb o2">
+              <img src="assets/icons/figma.svg" alt="Figma" />
+            </span>
+
+            <span class="orb o3">
+              <img src="assets/icons/html5.svg" alt="HTML5" />
+            </span>
+
+            <div class="code" aria-hidden="true">
+              <span>design.handoff()</span>
+              <span> .build("WordPress")</span>
+              <span> .goLive();</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Technology Marquee -->
+      <div class="marquee band">
+        <div class="track">
+          <div>
+            <span>WordPress</span>
+            <span>Elementor</span>
+            <span>Divi</span>
+            <span>WPBakery</span>
+            <span>Figma to WordPress</span>
+            <span>Bootstrap</span>
+            <span>Tailwind</span>
+            <span>JavaScript</span>
+            <span>Shopify</span>
+            <span>Webflow</span>
+            <span>Wix</span>
+          </div>
+
+          <div aria-hidden="true">
+            <span>WordPress</span>
+            <span>Elementor</span>
+            <span>Divi</span>
+            <span>WPBakery</span>
+            <span>Figma to WordPress</span>
+            <span>Bootstrap</span>
+            <span>Tailwind</span>
+            <span>JavaScript</span>
+            <span>Shopify</span>
+            <span>Webflow</span>
+            <span>Wix</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- About Section -->
+      <section class="light aboutsec" id="about">
+        <div class="wrap about">
+          <div class="aboutpic reveal">
+            <img
+              src="assets/img/waleed-desk.jpg"
+              alt="Waleed Anjum working at his desk"
+            />
+
+            <div class="tag">
+              <b>4+</b>
+              <span>
+                years building<br />
+                WordPress sites
+              </span>
+            </div>
+          </div>
+
+          <div class="reveal">
+            <p class="kicker">About me</p>
+
+            <h2>Detail-oriented, from the first screen to the last fix.</h2>
+
+            <p>
+              I'm Waleed Anjum, a WordPress developer with 4+ years of
+              experience delivering responsive, SEO-ready websites for
+              international clients.
+            </p>
+
+            <p>
+              I convert Figma and PSD designs into WordPress, build with
+              Elementor, Divi and WPBakery, and write custom front-end code when
+              a layout needs it. I'm comfortable owning a project from design
+              handoff to go-live and ongoing maintenance.
+            </p>
+
+            <ul class="high">
+              <li>
+                <b>Page builders</b>
+                <span>Elementor, Divi and WPBakery</span>
+              </li>
+
+              <li>
+                <b>Design conversion</b>
+                <span>Figma and PSD to WordPress</span>
+              </li>
+
+              <li>
+                <b>Front-end</b>
+                <span>HTML, CSS, Bootstrap, Tailwind, JavaScript</span>
+              </li>
+
+              <li>
+                <b>Other platforms</b>
+                <span>Some experience with Shopify, Wix and Webflow</span>
+              </li>
+            </ul>
+
+            <div class="actions">
+              <a class="btn dark" href="#contact">Work with me</a>
+
+              <a
+                class="btn ghost"
+                href="https://wa.me/923067123116"
+                target="_blank"
+                rel="noopener"
+              >
+                WhatsApp me
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="wrap facts reveal">
+          <div>
+            <b>4+ years</b>
+            <span>WordPress experience</span>
+          </div>
+
+          <div>
+            <b>24 projects</b>
+            <span>Live websites shown</span>
+          </div>
+
+          <div>
+            <b>Worldwide</b>
+            <span>International clients</span>
+          </div>
+
+          <div>
+            <b>End to end</b>
+            <span>Handoff to maintenance</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services Section -->
+      <section class="wrap" id="services">
+        <div class="sechead reveal">
+          <span class="eyebrow">Services</span>
+          <h2>What I can do for you</h2>
+        </div>
+
+        <div class="grid three">
+          <article class="card service reveal" id="s1">
+            <img
+              class="art"
+              src="assets/services/s1.svg"
+              alt=""
+              loading="lazy"
+            />
+            <span class="num">01</span>
+            <h3>Custom WordPress Websites</h3>
+            <p>
+              Responsive, SEO-ready business sites that are easy for you to
+              manage.
+            </p>
+            <ul class="tags">
+              <li>Elementor</li>
+              <li>Divi</li>
+              <li>WPBakery</li>
+            </ul>
+          </article>
+
+          <article class="card service reveal" id="s2">
+            <img
+              class="art"
+              src="assets/services/s2.svg"
+              alt=""
+              loading="lazy"
+            />
+            <span class="num">02</span>
+            <h3>Figma / PSD to WordPress</h3>
+            <p>
+              Your design converted into a faithful, responsive WordPress build.
+            </p>
+            <ul class="tags">
+              <li>Figma</li>
+              <li>PSD</li>
+              <li>Pixel accuracy</li>
+            </ul>
+          </article>
+
+          <article class="card service reveal" id="s3">
+            <img
+              class="art"
+              src="assets/services/s3.svg"
+              alt=""
+              loading="lazy"
+            />
+            <span class="num">03</span>
+            <h3>Front-End Development</h3>
+            <p>
+              Custom sections and layouts where page builders are not enough.
+            </p>
+            <ul class="tags">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>Bootstrap</li>
+              <li>Tailwind</li>
+              <li>JavaScript</li>
+            </ul>
+          </article>
+
+          <article class="card service reveal" id="s4">
+            <img
+              class="art"
+              src="assets/services/s4.svg"
+              alt=""
+              loading="lazy"
+            />
+            <span class="num">04</span>
+            <h3>SEO-Ready Setup</h3>
+            <p>
+              Clean structure, mobile friendliness and on-page basics from day
+              one.
+            </p>
+            <ul class="tags">
+              <li>Headings</li>
+              <li>Meta</li>
+              <li>Responsive</li>
+            </ul>
+          </article>
+
+          <article class="card service reveal" id="s5">
+            <img
+              class="art"
+              src="assets/services/s5.svg"
+              alt=""
+              loading="lazy"
+            />
+            <span class="num">05</span>
+            <h3>Shopify, Wix &amp; Webflow</h3>
+            <p>Some hands-on experience launching sites on these platforms.</p>
+            <ul class="tags">
+              <li>Shopify</li>
+              <li>Wix</li>
+              <li>Webflow</li>
+            </ul>
+          </article>
+
+          <article class="card service reveal" id="s6">
+            <img
+              class="art"
+              src="assets/services/s6.svg"
+              alt=""
+              loading="lazy"
+            />
+            <span class="num">06</span>
+            <h3>Maintenance &amp; Support</h3>
+            <p>Updates, fixes and improvements after your site goes live.</p>
+            <ul class="tags">
+              <li>Updates</li>
+              <li>Fixes</li>
+              <li>Content</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- Skills Section -->
+      <section class="wrap" id="skills">
+        <div class="sechead reveal">
+          <span class="eyebrow">Toolbox</span>
+          <h2>Skills and tools</h2>
+        </div>
+
+        <div class="tools">
+          <div class="tool reveal">
+            <i>
+              <img
+                src="assets/icons/wordpress.svg"
+                alt=""
+                width="30"
+                height="30"
+              />
+            </i>
+            <span>WordPress<small>CMS</small></span>
+          </div>
+
+          <div class="tool reveal">
+            <i>
+              <img
+                src="assets/icons/elementor.svg"
+                alt=""
+                width="30"
+                height="30"
+              />
+            </i>
+            <span>Elementor<small>Page builder</small></span>
+          </div>
+
+          <div class="tool reveal">
+            <i><b>D</b></i>
+            <span>Divi<small>Page builder</small></span>
+          </div>
+
+          <div class="tool reveal">
+            <i><b>W</b></i>
+            <span>WPBakery<small>Page builder</small></span>
+          </div>
+
+          <div class="tool reveal">
+            <i>
+              <img src="assets/icons/figma.svg" alt="" width="30" height="30" />
+            </i>
+            <span>Figma<small>Design to code</small></span>
+          </div>
+
+          <div class="tool reveal">
+            <i>
+              <img
+                src="assets/icons/adobephotoshop.svg"
+                alt=""
+                width="30"
+                height="30"
+              />
+            </i>
+            <span>Photoshop / PSD<small>Design to code</small></span>
+          </div>
+
+          <div class="tool reveal">
+            <i>
+              <img src="assets/icons/html5.svg" alt="" width="30" height="30" />
+            </i>
+            <span>HTML5<small>Front-end</small></span>
+          </div>
+
+          <div class="tool reveal">
+            <i>
+              <img src="assets/icons/css3.svg" alt="" width="30" height="30" />
+            </i>
+            <span>CSS3<small>Front-end</small></span>
+          </div>
+
+          <div class="tool reveal">
+            <i>
+              <img
+                src="assets/icons/bootstrap.svg"
+                alt=""
+                width="30"
+                height="30"
+              />
+            </i>
+            <span>Bootstrap<small>Framework</small></span>
+          </div>
+
+          <div class="tool reveal">
+            <i>
+              <img
+                src="assets/icons/tailwindcss.svg"
+                alt=""
+                width="30"
+                height="30"
+              />
+            </i>
+            <span>Tailwind CSS<small>Framework</small></span>
+          </div>
+
+          <div class="tool reveal">
+            <i>
+              <img
+                src="assets/icons/javascript.svg"
+                alt=""
+                width="30"
+                height="30"
+              />
+            </i>
+            <span>JavaScript<small>Basic</small></span>
+          </div>
+
+          <div class="tool reveal">
+            <i>
+              <img
+                src="assets/icons/github.svg"
+                alt=""
+                width="30"
+                height="30"
+              />
+            </i>
+            <span>GitHub<small>Version control</small></span>
+          </div>
+
+          <div class="tool reveal">
+            <i>
+              <img
+                src="assets/icons/shopify.svg"
+                alt=""
+                width="30"
+                height="30"
+              />
+            </i>
+            <span>Shopify<small>Some experience</small></span>
+          </div>
+
+          <div class="tool reveal">
+            <i>
+              <img src="assets/icons/wix.svg" alt="" width="30" height="30" />
+            </i>
+            <span>Wix<small>Some experience</small></span>
+          </div>
+
+          <div class="tool reveal">
+            <i>
+              <img
+                src="assets/icons/webflow.svg"
+                alt=""
+                width="30"
+                height="30"
+              />
+            </i>
+            <span>Webflow<small>Some experience</small></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section class="work" id="work">
+        <div class="wrap">
+          <div class="sechead reveal">
+            <span class="eyebrow">Selected work</span>
+            <h2>Projects</h2>
+          </div>
+
+          <p class="hint">
+            Hover a project to scroll it, or open the side preview.
+          </p>
+
+          <div class="filters">
+            <button class="on" data-f="all">All</button>
+            <button data-f="business">Business &amp; Trade</button>
+            <button data-f="services">Services</button>
+            <button data-f="construction">Construction &amp; Property</button>
+            <button data-f="ecommerce">Stores &amp; Brands</button>
+          </div>
+
+          <div class="grid three clip" id="projects"></div>
+
+          <p class="center">
+            <button type="button" class="btn ghost" id="more">
+              Show all projects
+            </button>
+          </p>
+        </div>
+
+        <div class="marquee names">
+          <div class="track">
+            <div>
+              <span>Shawnee Cycle &amp; Powersports</span>
+              <span>Jasapadu Construction</span>
+              <span>MTECH Global Solution</span>
+              <span>Serenity Village</span>
+              <span>The Modular Group</span>
+              <span>Rowland Development</span>
+              <span>NAS House Coffee</span>
+              <span>Bizna Zoom</span>
+              <span>ADU Store</span>
+              <span>YLM Human Care</span>
+              <span>Go Khalifah Cocoa</span>
+              <span>Love Mom</span>
+              <span>V-Shield Asia</span>
+              <span>Go Khalifah Gold</span>
+              <span>Trust Point</span>
+              <span>Active Day Camps</span>
+              <span>NetZero Modular</span>
+              <span>Legaci Rituals</span>
+              <span>Clearview Coach Group</span>
+              <span>Your Happy Sleepers</span>
+              <span>Hidayah Quran Academy</span>
+              <span>The DD's Boutique Cattery</span>
+              <span>Regency Kitchens</span>
+              <span>Queen City Management</span>
             </div>
 
-            <div class="contactbox">
-
-                <aside>
-
-                    <h2>Contact details</h2>
-                    <p>Reach me directly through any of these.</p>
-
-                    <a class="way" href="https://wa.me/923067123116" target="_blank" rel="noopener">
-
-                        <i>
-                            <img src="assets/icons/whatsapp.svg" alt="">
-                        </i>
-
-                        <span>
-                            <small>WhatsApp Business</small>
-                            <b>+92 306 7123116</b>
-                            <em>Quick questions and project chat</em>
-                        </span>
-
-                        <u>↗</u>
-                    </a>
-
-                    <a class="way" href="mailto:waleedanjum482@gmail.com">
-
-                        <i>
-                            <img src="assets/icons/gmail.svg" alt="">
-                        </i>
-
-                        <span>
-                            <small>Email</small>
-                            <b>waleedanjum482@gmail.com</b>
-                            <em>Briefs, files and details</em>
-                        </span>
-
-                        <u>↗</u>
-                    </a>
-
-                    <a class="way" href="https://www.linkedin.com/in/waleed-anjum-557a78261/" target="_blank"
-                        rel="noopener">
-
-                        <i>
-                            <img src="assets/icons/linkedin.svg" alt="">
-                        </i>
-
-                        <span>
-                            <small>LinkedIn</small>
-                            <b>Waleed Anjum</b>
-                            <em>Connect professionally</em>
-                        </span>
-
-                        <u>↗</u>
-                    </a>
-
-                    <figure class="me">
-                        <img src="assets/img/avatar.jpg" alt="">
-
-                        <figcaption>
-                            <b>Waleed Anjum</b>
-                            <span>
-                                <i class="dot"></i>
-                                Available for new projects
-                            </span>
-                        </figcaption>
-                    </figure>
-
-                </aside>
-
-                <form class="form" data-subject="Project enquiry">
-
-                    <h2>Send a message</h2>
-
-                    <div class="row">
-
-                        <label>
-                            Your name
-                            <input name="Name" placeholder="Full name" autocomplete="name" required>
-                        </label>
-
-                        <label>
-                            Your email
-                            <input type="email" name="Email" placeholder="you@company.com" autocomplete="email"
-                                required>
-                        </label>
-
-                    </div>
-
-                    <fieldset>
-                        <legend>What do you need?</legend>
-
-                        <div class="chips">
-
-                            <label class="chip">
-                                <input type="radio" name="Service" value="Custom WordPress Websites" checked>
-                                <span>Custom WordPress Websites</span>
-                            </label>
-
-                            <label class="chip">
-                                <input type="radio" name="Service" value="Figma / PSD to WordPress">
-                                <span>Figma / PSD to WordPress</span>
-                            </label>
-
-                            <label class="chip">
-                                <input type="radio" name="Service" value="Front-End Development">
-                                <span>Front-End Development</span>
-                            </label>
-
-                            <label class="chip">
-                                <input type="radio" name="Service" value="SEO-Ready Setup">
-                                <span>SEO-Ready Setup</span>
-                            </label>
-
-                            <label class="chip">
-                                <input type="radio" name="Service" value="Shopify, Wix &amp; Webflow">
-                                <span>Shopify, Wix &amp; Webflow</span>
-                            </label>
-
-                            <label class="chip">
-                                <input type="radio" name="Service" value="Maintenance &amp; Support">
-                                <span>Maintenance &amp; Support</span>
-                            </label>
-
-                        </div>
-                    </fieldset>
-
-                    <div class="row">
-
-                        <label>
-                            Budget (optional)
-                            <input name="Budget" placeholder="Your budget and currency">
-                        </label>
-
-                        <label>
-                            Timeline (optional)
-                            <input name="Timeline" placeholder="When do you need it?">
-                        </label>
-
-                    </div>
-
-                    <label>
-                        Project details
-                        <textarea name="Message" rows="6" placeholder="Pages needed, design status, reference sites..."
-                            required></textarea>
-                    </label>
-
-                    <div class="actions">
-                        <button class="btn" data-via="wa">
-                            Send on WhatsApp →
-                        </button>
-
-                        <button class="btn ghost" data-via="mail">
-                            Send by email
-                        </button>
-                    </div>
-
-                </form>
-
+            <div aria-hidden="true">
+              <span>Jasapadu Construction</span>
+              <span>MTECH Global Solution</span>
+              <span>The Modular Group</span>
+              <span>NAS House Coffee</span>
+              <span>ADU Store</span>
+              <span>Rowland Development</span>
+              <span>Serenity Village</span>
+              <span>Go Khalifah Gold</span>
+              <span>Trust Point</span>
+              <span>Active Day Camps</span>
+              <span>NetZero Modular</span>
+              <span>YLM Human Care</span>
+              <span>Regency Kitchens</span>
+              <span>Queen City Management</span>
+              <span>Shawnee Cycle &amp; Powersports</span>
+              <span>Go Khalifah Cocoa</span>
+              <span>Love Mom</span>
+              <span>V-Shield Asia</span>
+              <span>Legaci Rituals</span>
+              <span>Clearview Coach Group</span>
+              <span>Your Happy Sleepers</span>
+              <span>Bizna Zoom</span>
+              <span>Hidayah Quran Academy</span>
+              <span>The DD's Boutique Cattery</span>
             </div>
-        </section>
+          </div>
+        </div>
+      </section>
 
+      <!-- Video Editing Section -->
+      <section class="wrap" id="video-editing">
+        <div class="sechead reveal">
+          <p class="kicker">Video editing</p>
+          <h2>Videos I edited for <span class="grad">clients</span></h2>
+          <p>
+            Beyond websites, I edit promos, social reels and brand videos. Press
+            play on any of them.
+          </p>
+        </div>
+
+        <div
+          class="vfilters"
+          id="veFilters"
+          role="group"
+          aria-label="Filter videos"
+        ></div>
+        <div class="vgrid" id="veGrid"></div>
+
+        <div class="center">
+          <a class="btn" href="#contact">Get a video edited</a>
+        </div>
+
+        <div
+          class="vmodal"
+          id="veModal"
+          role="dialog"
+          aria-modal="true"
+          aria-label="Video player"
+        >
+          <div class="vstage">
+            <button
+              class="vclose"
+              id="veClose"
+              type="button"
+              aria-label="Close video"
+            >
+              &times;
+            </button>
+            <div class="vframe" id="veFrame"></div>
+            <p class="vcaption" id="veCaption"></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Process Section -->
+      <section class="light" id="process">
+        <div class="wrap">
+          <div class="sechead reveal">
+            <span class="eyebrow">How I work</span>
+            <h2>Four simple steps</h2>
+          </div>
+
+          <div class="flow">
+            <article class="stage reveal">
+              <span class="node">1</span>
+
+              <figure>
+                <img
+                  src="assets/steps/step1.svg"
+                  alt="Illustration of step 1: Design handoff"
+                  loading="lazy"
+                />
+              </figure>
+
+              <div class="body">
+                <span class="label">Step 1 of 4</span>
+                <h3>Design handoff</h3>
+                <p>
+                  You share your Figma, PSD or idea. We go through pages,
+                  features and timeline.
+                </p>
+                <ul>
+                  <li>Design files or brief</li>
+                  <li>Page list</li>
+                  <li>Scope agreed</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="stage reveal">
+              <span class="node">2</span>
+
+              <figure>
+                <img
+                  src="assets/steps/step2.svg"
+                  alt="Illustration of step 2: Build"
+                  loading="lazy"
+                />
+              </figure>
+
+              <div class="body">
+                <span class="label">Step 2 of 4</span>
+                <h3>Build</h3>
+                <p>
+                  I build the site in WordPress with Elementor, Divi or
+                  WPBakery, adding custom front-end code where needed.
+                </p>
+                <ul>
+                  <li>WordPress setup</li>
+                  <li>Page building</li>
+                  <li>Custom HTML, CSS, JS</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="stage reveal">
+              <span class="node">3</span>
+
+              <figure>
+                <img
+                  src="assets/steps/step3.svg"
+                  alt="Illustration of step 3: Test"
+                  loading="lazy"
+                />
+              </figure>
+
+              <div class="body">
+                <span class="label">Step 3 of 4</span>
+                <h3>Test</h3>
+                <p>
+                  I check the layout on different screen sizes and set up the
+                  SEO basics.
+                </p>
+                <ul>
+                  <li>Mobile and desktop checks</li>
+                  <li>Links and forms</li>
+                  <li>SEO basics</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="stage reveal">
+              <span class="node">4</span>
+
+              <figure>
+                <img
+                  src="assets/steps/step4.svg"
+                  alt="Illustration of step 4: Go-live &amp; care"
+                  loading="lazy"
+                />
+              </figure>
+
+              <div class="body">
+                <span class="label">Step 4 of 4</span>
+                <h3>Go-live &amp; care</h3>
+                <p>
+                  The site goes live, with handover and ongoing maintenance
+                  afterwards.
+                </p>
+                <ul>
+                  <li>Launch</li>
+                  <li>Handover</li>
+                  <li>Updates and fixes</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials Section -->
+      <section class="wrap" id="reviews-sec">
+        <div class="sechead reveal">
+          <span class="eyebrow">Testimonials</span>
+          <h2>Words from clients</h2>
+        </div>
+
+        <div
+          class="carousel"
+          id="testimonials"
+          aria-label="Client testimonials"
+        >
+          <div class="slides"></div>
+
+          <div class="ctrl">
+            <button class="prev" aria-label="Previous">←</button>
+            <div class="dots"></div>
+            <button class="next" aria-label="Next">→</button>
+          </div>
+        </div>
+
+        <details class="leave">
+          <summary>Leave a review</summary>
+
+          <form class="card form" data-subject="Client review">
+            <h2>Leave a review</h2>
+
+            <label>
+              Your name
+              <input name="Name" required />
+            </label>
+
+            <label>
+              Company or website
+              <input name="Company" />
+            </label>
+
+            <label>
+              Rating
+              <select name="Rating">
+                <option>5 / 5</option>
+                <option>4 / 5</option>
+                <option>3 / 5</option>
+                <option>2 / 5</option>
+                <option>1 / 5</option>
+              </select>
+            </label>
+
+            <label>
+              Your review
+              <textarea name="Review" rows="5" required></textarea>
+            </label>
+
+            <div class="actions">
+              <button class="btn" data-via="wa">Send on WhatsApp</button>
+
+              <button class="btn ghost" data-via="mail">Send by email</button>
+            </div>
+          </form>
+        </details>
+      </section>
+
+      <!-- FAQ Section -->
+      <section class="wrap" id="faq">
+        <div class="faqgrid">
+          <aside class="faqside reveal">
+            <p class="kicker">FAQ</p>
+
+            <h2>Questions before we start?</h2>
+
+            <p>
+              Quick answers about how I work. Need something else? Send me a
+              message.
+            </p>
+
+            <div class="who">
+              <img src="assets/img/avatar.jpg" alt="" />
+
+              <span>
+                <b>Ask Waleed directly</b>
+                <small>WhatsApp or email</small>
+              </span>
+            </div>
+
+            <div class="actions">
+              <a
+                class="btn"
+                href="https://wa.me/923067123116"
+                target="_blank"
+                rel="noopener"
+              >
+                Chat on WhatsApp
+              </a>
+
+              <a class="btn ghost" href="mailto:waleedanjum482@gmail.com">
+                Email me
+              </a>
+            </div>
+          </aside>
+
+          <div>
+            <details class="reveal" name="faq" open>
+              <summary>
+                <i>01</i>
+                <span>What should I send to get started?</span>
+              </summary>
+              <p>
+                Your Figma or PSD file, or a short description of the pages you
+                need, plus any websites you like.
+              </p>
+            </details>
+
+            <details class="reveal" name="faq">
+              <summary>
+                <i>02</i>
+                <span>Which builders do you work with?</span>
+              </summary>
+              <p>
+                Elementor, Divi and WPBakery, with custom HTML, CSS and
+                JavaScript where needed.
+              </p>
+            </details>
+
+            <details class="reveal" name="faq">
+              <summary>
+                <i>03</i>
+                <span>Can you help after launch?</span>
+              </summary>
+              <p>Yes. I offer ongoing maintenance, fixes and updates.</p>
+            </details>
+
+            <details class="reveal" name="faq">
+              <summary>
+                <i>04</i>
+                <span>Do you work with international clients?</span>
+              </summary>
+              <p>
+                Yes, my experience is in delivering websites for international
+                clients.
+              </p>
+            </details>
+
+            <details class="reveal" name="faq">
+              <summary>
+                <i>05</i>
+                <span>Can you convert my Figma or PSD design?</span>
+              </summary>
+              <p>
+                Yes. Figma and PSD to WordPress conversion is one of my main
+                services.
+              </p>
+            </details>
+
+            <details class="reveal" name="faq">
+              <summary>
+                <i>06</i>
+                <span>Will my website work on mobile?</span>
+              </summary>
+              <p>
+                Yes. I build responsive layouts and check them on different
+                screen sizes.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA Section -->
+      <section class="wrap cta reveal">
+        <h2>Have a design ready to go live?</h2>
+
+        <p>Send me your Figma, PSD or idea and let's plan the build.</p>
+
+        <div class="actions">
+          <a class="btn" href="#contact">Start a project</a>
+
+          <a
+            class="btn ghost"
+            href="https://wa.me/923067123116"
+            target="_blank"
+            rel="noopener"
+          >
+            WhatsApp me
+          </a>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section class="wrap" id="contact">
+        <div class="sechead reveal">
+          <span class="eyebrow">Contact</span>
+          <h2>Let's talk about your project</h2>
+        </div>
+
+        <div class="contactbox">
+          <aside>
+            <h2>Contact details</h2>
+            <p>Reach me directly through any of these.</p>
+
+            <a
+              class="way"
+              href="https://wa.me/923067123116"
+              target="_blank"
+              rel="noopener"
+            >
+              <i>
+                <img src="assets/icons/whatsapp.svg" alt="" />
+              </i>
+
+              <span>
+                <small>WhatsApp Business</small>
+                <b>+92 306 7123116</b>
+                <em>Quick questions and project chat</em>
+              </span>
+
+              <u>↗</u>
+            </a>
+
+            <a class="way" href="mailto:waleedanjum482@gmail.com">
+              <i>
+                <img src="assets/icons/gmail.svg" alt="" />
+              </i>
+
+              <span>
+                <small>Email</small>
+                <b>waleedanjum482@gmail.com</b>
+                <em>Briefs, files and details</em>
+              </span>
+
+              <u>↗</u>
+            </a>
+
+            <a
+              class="way"
+              href="https://www.linkedin.com/in/waleed-anjum-557a78261/"
+              target="_blank"
+              rel="noopener"
+            >
+              <i>
+                <img src="assets/icons/linkedin.svg" alt="" />
+              </i>
+
+              <span>
+                <small>LinkedIn</small>
+                <b>Waleed Anjum</b>
+                <em>Connect professionally</em>
+              </span>
+
+              <u>↗</u>
+            </a>
+
+            <figure class="me">
+              <img src="assets/img/avatar.jpg" alt="" />
+
+              <figcaption>
+                <b>Waleed Anjum</b>
+                <span>
+                  <i class="dot"></i>
+                  Available for new projects
+                </span>
+              </figcaption>
+            </figure>
+          </aside>
+
+          <form class="form" data-subject="Project enquiry">
+            <h2>Send a message</h2>
+
+            <div class="row">
+              <label>
+                Your name
+                <input
+                  name="Name"
+                  placeholder="Full name"
+                  autocomplete="name"
+                  required
+                />
+              </label>
+
+              <label>
+                Your email
+                <input
+                  type="email"
+                  name="Email"
+                  placeholder="you@company.com"
+                  autocomplete="email"
+                  required
+                />
+              </label>
+            </div>
+
+            <fieldset>
+              <legend>What do you need?</legend>
+
+              <div class="chips">
+                <label class="chip">
+                  <input
+                    type="radio"
+                    name="Service"
+                    value="Custom WordPress Websites"
+                    checked
+                  />
+                  <span>Custom WordPress Websites</span>
+                </label>
+
+                <label class="chip">
+                  <input
+                    type="radio"
+                    name="Service"
+                    value="Figma / PSD to WordPress"
+                  />
+                  <span>Figma / PSD to WordPress</span>
+                </label>
+
+                <label class="chip">
+                  <input
+                    type="radio"
+                    name="Service"
+                    value="Front-End Development"
+                  />
+                  <span>Front-End Development</span>
+                </label>
+
+                <label class="chip">
+                  <input type="radio" name="Service" value="SEO-Ready Setup" />
+                  <span>SEO-Ready Setup</span>
+                </label>
+
+                <label class="chip">
+                  <input
+                    type="radio"
+                    name="Service"
+                    value="Shopify, Wix &amp; Webflow"
+                  />
+                  <span>Shopify, Wix &amp; Webflow</span>
+                </label>
+
+                <label class="chip">
+                  <input
+                    type="radio"
+                    name="Service"
+                    value="Maintenance &amp; Support"
+                  />
+                  <span>Maintenance &amp; Support</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="row">
+              <label>
+                Budget (optional)
+                <input name="Budget" placeholder="Your budget and currency" />
+              </label>
+
+              <label>
+                Timeline (optional)
+                <input name="Timeline" placeholder="When do you need it?" />
+              </label>
+            </div>
+
+            <label>
+              Project details
+              <textarea
+                name="Message"
+                rows="6"
+                placeholder="Pages needed, design status, reference sites..."
+                required
+              ></textarea>
+            </label>
+
+            <div class="actions">
+              <button class="btn" data-via="wa">Send on WhatsApp →</button>
+
+              <button class="btn ghost" data-via="mail">Send by email</button>
+            </div>
+          </form>
+        </div>
+      </section>
     </main>
 
     <!-- Footer -->
     <footer class="footer">
+      <div class="aurora" aria-hidden="true">
+        <i></i>
+        <i></i>
+        <i></i>
+      </div>
 
-        <div class="aurora" aria-hidden="true">
-            <i></i>
-            <i></i>
-            <i></i>
+      <canvas class="dotsfx" aria-hidden="true"></canvas>
+
+      <div class="wrap foothead">
+        <h2>Let's build your next website.</h2>
+        <a class="btn" href="#contact">Get in touch →</a>
+      </div>
+
+      <div class="wrap cols">
+        <div>
+          <a class="brand" href="#home">
+            <img
+              src="assets/img/avatar.jpg"
+              alt="Waleed Anjum"
+              width="46"
+              height="46"
+            />
+
+            <span>
+              <b>Waleed Anjum</b>
+              <small>WordPress Developer</small>
+            </span>
+          </a>
+
+          <p>
+            Responsive, SEO-ready websites for international clients, from
+            design handoff to go-live and maintenance.
+          </p>
         </div>
 
-        <canvas class="dotsfx" aria-hidden="true"></canvas>
+        <div class="footer-links">
+          <h4>Pages</h4>
 
-        <div class="wrap foothead">
-            <h2>Let's build your next website.</h2>
-            <a class="btn" href="#contact">Get in touch →</a>
+          <a href="#home">
+            <i data-lucide="house"></i>
+            <span>Home</span>
+          </a>
+          <a href="#about">
+            <i data-lucide="user-round"></i>
+            <span>About</span>
+          </a>
+          <a href="#services">
+            <i data-lucide="briefcase-business"></i>
+            <span>Services</span>
+          </a>
+          <a href="#work">
+            <i data-lucide="folder-kanban"></i>
+            <span>Projects</span>
+          </a>
+          <a href="#reviews-sec">
+            <i data-lucide="star"></i>
+            <span>Reviews</span>
+          </a>
+          <a href="#contact">
+            <i data-lucide="mail"></i>
+            <span>Contact</span>
+          </a>
         </div>
 
-        <div class="wrap cols">
+        <div class="footer-links">
+          <h4>Services</h4>
 
-            <div>
-                <a class="brand" href="#home">
-                    <img src="assets/img/avatar.jpg" alt="Waleed Anjum" width="46" height="46">
-
-                    <span>
-                        <b>Waleed Anjum</b>
-                        <small>WordPress Developer</small>
-                    </span>
-                </a>
-
-                <p>
-                    Responsive, SEO-ready websites for international clients,
-                    from design handoff to go-live and maintenance.
-                </p>
-            </div>
-
-            <div>
-                <h4>Pages</h4>
-                <a href="#home">Home</a>
-                <a href="#about">About</a>
-                <a href="#services">Services</a>
-                <a href="#work">Projects</a>
-                <a href="#reviews-sec">Reviews</a>
-                <a href="#contact">Contact</a>
-            </div>
-
-            <div>
-                <h4>Services</h4>
-                <a href="#s1">Custom WordPress Websites</a>
-                <a href="#s2">Figma / PSD to WordPress</a>
-                <a href="#s3">Front-End Development</a>
-                <a href="#s4">SEO-Ready Setup</a>
-                <a href="#s5">Shopify, Wix &amp; Webflow</a>
-                <a href="#s6">Maintenance &amp; Support</a>
-            </div>
-            <div class="fcontact">
-                <h4>Contact</h4>
-
-                <p class="fstatus"><i class="dot"></i> Available for new projects</p>
-
-                <a class="fc" href="https://wa.me/923067123116" target="_blank" rel="noopener">
-                    <i><img src="assets/icons/whatsapp.svg" alt="" width="22" height="22"></i>
-                    <span>
-                        <small>WhatsApp</small>
-                        <b>+92 306 7123116</b>
-                    </span>
-                    <u aria-hidden="true">↗</u>
-                </a>
-
-                <a class="fc" href="mailto:waleedanjum482@gmail.com">
-                    <i><img src="assets/icons/gmail.svg" alt="" width="22" height="22"></i>
-                    <span>
-                        <small>Email</small>
-                        <b>waleedanjum482@gmail.com</b>
-                    </span>
-                    <u aria-hidden="true">↗</u>
-                </a>
-
-                <a class="fc" href="https://www.linkedin.com/in/waleed-anjum-557a78261/" target="_blank" rel="noopener">
-                    <i><img src="assets/icons/linkedin.svg" alt="" width="22" height="22"></i>
-                    <span>
-                        <small>LinkedIn</small>
-                        <b>Waleed Anjum</b>
-                    </span>
-                    <u aria-hidden="true">↗</u>
-                </a>
-            </div>
-
+          <a href="#s1">
+            <i data-lucide="panels-top-left"></i>
+            <span>Custom WordPress Websites</span>
+          </a>
+          <a href="#s2">
+            <i data-lucide="palette"></i>
+            <span>Figma / PSD to WordPress</span>
+          </a>
+          <a href="#s3">
+            <i data-lucide="code-2"></i>
+            <span>Front-End Development</span>
+          </a>
+          <a href="#s4">
+            <i data-lucide="search-check"></i>
+            <span>SEO-Ready Setup</span>
+          </a>
+          <a href="#s5">
+            <i data-lucide="shopping-bag"></i>
+            <span>Shopify, Wix &amp; Webflow</span>
+          </a>
+          <a href="#s6">
+            <i data-lucide="wrench"></i>
+            <span>Maintenance &amp; Support</span>
+          </a>
         </div>
 
-        <div class="wrap copy">
-            © <span class="year">2026</span> Waleed Anjum.
-            All rights reserved.
+        <div class="fcontact">
+          <h4>Contact</h4>
 
-            <a href="#" class="totop">Back to top ↑</a>
+          <p class="fstatus"><i class="dot"></i> Available for new projects</p>
+
+          <a
+            class="fc"
+            href="https://wa.me/923067123116"
+            target="_blank"
+            rel="noopener"
+          >
+            <i
+              ><img
+                src="assets/icons/whatsapp.svg"
+                alt=""
+                width="22"
+                height="22"
+            /></i>
+            <span>
+              <small>WhatsApp</small>
+              <b>+92 306 7123116</b>
+            </span>
+            <u aria-hidden="true">↗</u>
+          </a>
+
+          <a class="fc" href="mailto:waleedanjum482@gmail.com">
+            <i
+              ><img src="assets/icons/gmail.svg" alt="" width="22" height="22"
+            /></i>
+            <span>
+              <small>Email</small>
+              <b>waleedanjum482@gmail.com</b>
+            </span>
+            <u aria-hidden="true">↗</u>
+          </a>
+
+          <a
+            class="fc"
+            href="https://www.linkedin.com/in/waleed-anjum-557a78261/"
+            target="_blank"
+            rel="noopener"
+          >
+            <i
+              ><img
+                src="assets/icons/linkedin.svg"
+                alt=""
+                width="22"
+                height="22"
+            /></i>
+            <span>
+              <small>LinkedIn</small>
+              <b>Waleed Anjum</b>
+            </span>
+            <u aria-hidden="true">↗</u>
+          </a>
         </div>
+      </div>
 
+      <div class="wrap copy">
+        © <span class="year">2026</span> Waleed Anjum. All rights reserved.
+
+        <a href="#" class="totop">Back to top ↑</a>
+      </div>
     </footer>
 
     <!-- Floating WhatsApp Button -->
-    <a class="wa" href="https://wa.me/923067123116" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
-        WhatsApp
+    <a
+      class="wa"
+      href="https://wa.me/923067123116"
+      target="_blank"
+      rel="noopener"
+      aria-label="Chat on WhatsApp"
+    >
+      WhatsApp
     </a>
 
     <!-- JavaScript Files -->
@@ -1228,6 +1421,9 @@
     <script src="js/video.js"></script>
     <script src="js/mail.js"></script>
 
-</body>
-
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+      lucide.createIcons();
+    </script>
+  </body>
 </html>

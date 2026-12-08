@@ -3143,3 +3143,107 @@ section[id] {
     opacity: 1;
     translate: 3px -3px
 }
+
+
+/* =========================================
+   PREMIUM FOOTER LINKS
+========================================= */
+
+.footer-links h4 {
+    font-size: 1.05rem;
+    margin-bottom: 22px;
+    color: #2ff3c0;
+    position: relative;
+    display: inline-block;
+}
+
+.footer-links h4::after {
+    content: "";
+    display: block;
+    width: 35px;
+    height: 2px;
+    margin-top: 9px;
+    background: linear-gradient(90deg, #2ff3c0, #8b5cff);
+    border-radius: 10px;
+    transition: width .3s ease;
+}
+
+.footer-links:hover h4::after {
+    width: 65px;
+}
+
+.footer-links a {
+    display: flex !important;
+    align-items: center;
+    gap: 12px;
+    width: fit-content;
+    position: relative;
+    padding: 8px 0 !important;
+    color: #a6a8b8 !important;
+    font-size: .9rem;
+    transition: color .3s ease,
+                transform .3s ease;
+}
+
+/* Icon styling */
+.footer-links a i {
+    width: 19px;
+    height: 19px;
+    flex-shrink: 0;
+    color: #2ff3c0;
+    transition: color .3s ease,
+                transform .3s ease;
+}
+.footer .footer-links a i,
+.footer .footer-links a svg {
+    width: 19px;
+    height: 19px;
+}
+/* Animated underline */
+.footer-links a::after {
+    content: "";
+    position: absolute;
+    left: 31px;
+    bottom: 2px;
+    width: 0;
+    height: 1px;
+    background: linear-gradient(
+        90deg,
+        #2ff3c0,
+        #8b5cff
+    );
+    transition: width .35s ease;
+}
+
+/* Hover effects */
+.footer-links a:hover {
+    color: #fff !important;
+    transform: translateX(6px);
+}
+
+.footer-links a:hover i {
+    color: #8b5cff;
+    transform: scale(1.15);
+}
+
+.footer-links a:hover::after {
+    width: calc(100% - 31px);
+}
+
+/* Keyboard accessibility */
+.footer-links a:focus-visible {
+    outline: 2px solid #2ff3c0;
+    outline-offset: 4px;
+    border-radius: 4px;
+}
+
+/* Mobile spacing */
+@media(max-width:620px) {
+    .footer-links a {
+        padding: 9px 0 !important;
+    }
+
+    .footer-links h4 {
+        margin-bottom: 16px;
+    }
+}
