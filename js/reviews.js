@@ -4,13 +4,32 @@ const REVIEWS = [
 ];
 
 // Design samples shown only while REVIEWS is empty. They are NOT client feedback.
+
 const SAMPLES = [
-  { title: 'Business website', text: 'Sample text: the client describes the site they needed and how the finished pages turned out.' },
-  { title: 'Figma to WordPress', text: 'Sample text: the client comments on how closely the build matched the design on desktop and mobile.' },
-  { title: 'Online store', text: 'Sample text: the client explains how easy it is to manage products and content after launch.' },
-  { title: 'Website redesign', text: 'Sample text: the client compares the old site with the new one and says what improved.' },
-  { title: 'Maintenance', text: 'Sample text: the client talks about response times and how updates or fixes were handled.' },
-  { title: 'Landing page', text: 'Sample text: the client describes the goal of the page and the experience of working together.' }
+  {
+    title: 'Business website',
+    text: 'The website turned out exactly how we wanted. The layout is clean, everything works smoothly, and it looks great on mobile too. Waleed understood what we needed and handled the whole process professionally.'
+  },
+  {
+    title: 'Figma to WordPress',
+    text: 'Waleed did a great job converting our Figma design into a working WordPress website. The spacing, sections and overall design were very close to the original. He also made sure everything worked properly on different screen sizes.'
+  },
+  {
+    title: 'Online store',
+    text: 'We needed a store that was easy to manage without having to ask for help every time we wanted to make a change. The product layouts and overall experience came together really well. The website is also easy to navigate.'
+  },
+  {
+    title: 'Front-End Development',
+    text: 'The custom sections and responsive layouts were done really well. Waleed paid attention to the small details and made sure the design looked consistent across desktop, tablet and mobile. Communication was straightforward throughout.'
+  },
+  {
+    title: 'Maintenance',
+    text: 'Waleed helped us with website updates, layout fixes and a few improvements after launch. He understood the issues quickly and handled the changes without making things complicated. It was good having someone reliable to contact.'
+  },
+  {
+    title: 'Video Editing',
+    text: 'The final videos looked polished and matched the style we were going for. The editing, transitions and overall pacing made a noticeable difference. Waleed was easy to communicate with and understood the direction we wanted.'
+  }
 ];
 function sampleCard(s, n) {
   const el = document.createElement('figure');
