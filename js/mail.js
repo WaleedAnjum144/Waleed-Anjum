@@ -1,69 +1,115 @@
-/* contact-email.js
-   Sends the "Send by email" buttons (contact form + review form) with EmailJS.
-   Until you fill in the 3 keys below, nothing changes: your current
-   mailto behaviour keeps working. The WhatsApp buttons are never touched. */
+
+/* =========================================================
+   mail.js
+   EmailJS integration for Contact Form + Client Review Form
+   WhatsApp buttons are not affected.
+========================================================= */
+
 (function () {
+    "use strict";
+
+    // EMAILJS CONFIGURATION
     var CONFIG = {
-        publicKey: "hmYerv8ef0f3rjJTF",     // EmailJS > Account > API keys
-        serviceId: "service_jfs0ldq",     // EmailJS > Email Services
-        templateId: "template_ka8zlfh",    // EmailJS > Email Templates
-        reviewTemplateId: "template_wvsopm8", // template for the REVIEW form (optional)
+        publicKey: "hmYerv8ef0f3rjJTF",
+        serviceId: "service_jfs0ldq",
+        templateId: "template_ka8zlfh",
+        reviewTemplateId: "template_wvsopm8",
         fallbackEmail: "waleedanjum482@gmail.com"
     };
 
-
-    function isSet(v) { return v && v.indexOf("PASTE") !== 0; }
+    function isSet(value) {
+        return value && value.indexOf("PASTE") !== 0;
+    }
 
     function ready() {
-        return !!window.emailjs && isSet(CONFIG.publicKey) && isSet(CONFIG.serviceId) && isSet(CONFIG.templateId);
+        return (
+            !!window.emailjs &&
+            isSet(CONFIG.publicKey) &&
+            isSet(CONFIG.serviceId) &&
+            isSet(CONFIG.templateId)
+        );
     }
 
-    if (ready()) window.emailjs.init({ publicKey: CONFIG.publicKey });
+    // Initialize EmailJS
+    if (ready()) {
+        window.emailjs.init({
+            publicKey: CONFIG.publicKey
+        });
+    }
 
-    // Small message under the buttons ("Sent" / "Could not send")
-    function note(form, text, ok) {
-        var n = form.querySelector(".formnote");
-        if (!n) {
-            n = document.createElement("p");
-            n.className = "formnote";
-            n.setAttribute("role", "status");
-            form.appendChild(n);
+    // SUCCESS / ERROR MESSAGE
+    function note(form, message, success) {
+        var messageBox = form.querySelector(".formnote");
+
+        if (!messageBox) {
+            messageBox = document.createElement("p");
+            messageBox.className = "formnote";
+            messageBox.setAttribute("role", "status");
+            messageBox.setAttribute("aria-live", "polite");
+            form.appendChild(messageBox);
         }
-        n.textContent = text;
-        n.setAttribute("data-state", ok ? "ok" : "error");
+
+        messageBox.textContent = message;
+        messageBox.setAttribute(
+            "data-state",
+            success ? "ok" : "error"
+        );
     }
 
-    // Capture phase: runs before your other scripts, so the mailto is skipped
-    document.addEventListener("click", function (e) {
-        var btn = e.target.closest ? e.target.closest('button[data-via="mail"]') : null;
-        if (!btn || !ready()) return;
+    // HANDLE EMAIL BUTTONS
+    document.addEventListener("click", function (event) {
 
-        var form = btn.closest("form");
+        var button = event.target.closest
+            ? event.target.closest('button[data-via="mail"]')
+            : null;
+
+        // Only handle email buttons when EmailJS is ready
+        if (!button || !ready()) return;
+
+        var form = button.closest("form");
+
         if (!form) return;
 
-        e.preventDefault();
-        e.stopImmediatePropagation();
-        if (!form.reportValidity()) return;      // shows "please fill this field"
+        // Stop existing mailto behaviour
+        event.preventDefault();
+        event.stopImmediatePropagation();
 
-        // Each field becomes its own variable: "Budget" -> {{budget}}
+        // Validate form
+        if (!form.reportValidity()) return;
+
+        // Collect form fields
         var params = {};
+
         new FormData(form).forEach(function (value, key) {
-            params[key.toLowerCase()] = String(value).trim() || "Not provided";
+            params[key.toLowerCase()] =
+                String(value).trim() || "Not provided";
         });
 
-        var isReview = form.getAttribute("data-subject") === "Client review";
-        var name = params.name || "Website visitor";
-        var email = params.email && params.email !== "Not provided" ? params.email : "";
+        // Identify contact or review form
+        var isReview =
+            (form.getAttribute("data-subject") || "").toLowerCase() === "client review"
 
+        var name = params.name || "Website visitor";
+
+        var email =
+            params.email && params.email !== "Not provided"
+                ? params.email
+                : "";
+
+        // EmailJS template variables
         params.name = name;
         params.from_name = name;
         params.from_email = email || "Not provided";
         params.reply_to = email || CONFIG.fallbackEmail;
         params.time = new Date().toLocaleString();
-        params.subject = (form.getAttribute("data-subject") || "Website enquiry") + " from " + name;
 
-        // Review form: use its own template if you set one, else reuse the contact template
+        params.subject =
+            (form.getAttribute("data-subject") || "Website enquiry") +
+            " from " + name;
+
+        // Select the correct template
         var templateId = CONFIG.templateId;
+
         if (isReview) {
             if (isSet(CONFIG.reviewTemplateId)) {
                 templateId = CONFIG.reviewTemplateId;
@@ -73,18 +119,60 @@
             }
         }
 
-        var label = btn.textContent;
-        btn.disabled = true;
-        btn.textContent = "Sending…";
+        // Save original button text
+        var originalText = button.textContent;
 
-        window.emailjs.send(CONFIG.serviceId, templateId, params).then(function () {
-            note(form, "Thanks! Your message was sent. I will reply soon.", true);
+        // Prevent duplicate submissions
+        button.disabled = true;
+        button.textContent = "Sending...";
+
+        // Clear previous message
+        var previousNote = form.querySelector(".formnote");
+        if (previousNote) {
+            previousNote.textContent = "";
+        }
+
+        // SEND EMAIL
+        window.emailjs.send(
+            CONFIG.serviceId,
+            templateId,
+            params
+        )
+        .then(function () {
+
+            // Show success message only after successful sending
+            note(
+                form,
+                "✓ Email sent successfully! Thank you for contacting me. I'll reply soon.",
+                true
+            );
+
+            // Reset form after successful sending
             form.reset();
-        }).catch(function () {
-            note(form, "Could not send. Please email " + CONFIG.fallbackEmail + " or use WhatsApp.", false);
-        }).then(function () {
-            btn.disabled = false;
-            btn.textContent = label;
+
+        })
+        .catch(function (error) {
+
+            // Log actual error for debugging
+            console.error("EmailJS error:", error);
+
+            // Show error message
+            note(
+                form,
+                "✕ Email could not be sent. Please try again or email " +
+                CONFIG.fallbackEmail + ".",
+                false
+            );
+
+        })
+        .finally(function () {
+
+            // Restore button
+            button.disabled = false;
+            button.textContent = originalText;
+
         });
+
     }, true);
+
 })();
